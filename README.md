@@ -130,6 +130,7 @@ The data model is structured so those questions can be answered from the ledger 
 <!-- STATS:START -->
 | Date | Scanned | Flagged | High Risk | Issue-Worthy | Report Only | New High Risk |
 |------|---------|---------|-----------|--------------|-------------|---------------|
+| 2026-11-30 | 40 | 7 | 1 | 2 | 3 | 0 |
 | 2026-11-29 | 27 | 8 | 2 | 2 | 4 | 0 |
 | 2026-11-28 | 36 | 11 | 2 | 2 | 4 | 0 |
 | 2026-11-27 | 42 | 12 | 3 | 3 | 5 | 0 |
@@ -155,11 +156,10 @@ The data model is structured so those questions can be answered from the ledger 
 | 2026-11-07 | 42 | 16 | 2 | 2 | 2 | 0 |
 | 2026-11-06 | 43 | 18 | 3 | 3 | 4 | 0 |
 | 2026-11-05 | 42 | 13 | 3 | 3 | 4 | 0 |
-| 2026-11-04 | 39 | 9 | 3 | 3 | 3 | 0 |
+| 2026-11-04 | 39 | 9 | 3 | 3 | 3 | 1 |
 | 2026-11-03 | 42 | 8 | 2 | 2 | 4 | 0 |
 | 2026-11-02 | 41 | 12 | 2 | 3 | 5 | 0 |
-| 2026-11-01 | 39 | 7 | 2 | 3 | 4 | 1 |
-| 2026-10-31 | 39 | 10 | 2 | 3 | 4 | 2 |
+| 2026-11-01 | 39 | 7 | 2 | 3 | 4 | 2 |
 <!-- STATS:END -->
 
 ---
@@ -170,13 +170,12 @@ The data model is structured so those questions can be answered from the ledger 
 | Repo | Score | Findings | Action | Stars | Updated |
 |------|-------|----------|--------|-------|---------|
 | BlueSkyXN/CPA-Core-LTS | 1.000 | 7 | report_only | 12 | 2026-11-11 |
-| kaitranntt/CLIProxyAPIPlus | 1.000 | 6 | report_only | 276 | 2026-11-26 |
 | coddy-project/coddy-agent | 0.390 | 2 | report_only | 215 | 2026-11-29 |
 | zhu748/aistudio-api | 0.390 | 2 | report_only | 0 | 2026-11-12 |
+| WeZZard/mcp-relay | 0.390 | 2 | watch | 1 | 2026-11-02 |
 | xd88dx/afree-proxy | 0.390 | 2 | watch | 1 | 2026-11-28 |
-| yanxiabifei/feishu-bridge | 0.390 | 2 | watch | 1 | 2026-11-29 |
-| wjf1/agent-account-hub | 0.390 | 2 | watch | 0 | 2026-11-29 |
 | xinming-chenniang/dsh-session-slice | 0.390 | 2 | watch | 0 | 2026-11-29 |
+| theopenco/llmgateway | 0.350 | 1 | file_issue | 1768 | 2026-11-30 |
 <!-- REPO_STATS:END -->
 
 ---
