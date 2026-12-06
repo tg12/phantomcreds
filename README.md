@@ -130,6 +130,7 @@ The data model is structured so those questions can be answered from the ledger 
 <!-- STATS:START -->
 | Date | Scanned | Flagged | High Risk | Issue-Worthy | Report Only | New High Risk |
 |------|---------|---------|-----------|--------------|-------------|---------------|
+| 2026-12-06 | 29 | 8 | 2 | 2 | 4 | 0 |
 | 2026-12-05 | 33 | 8 | 3 | 3 | 5 | 0 |
 | 2026-12-04 | 41 | 8 | 3 | 3 | 6 | 0 |
 | 2026-12-03 | 41 | 9 | 3 | 3 | 6 | 0 |
@@ -158,8 +159,7 @@ The data model is structured so those questions can be answered from the ledger 
 | 2026-11-09 | 31 | 10 | 1 | 1 | 3 | 0 |
 | 2026-11-08 | 33 | 12 | 2 | 2 | 2 | 0 |
 | 2026-11-07 | 42 | 16 | 2 | 2 | 2 | 0 |
-| 2026-11-06 | 43 | 18 | 3 | 3 | 4 | 0 |
-| 2026-11-05 | 42 | 13 | 3 | 3 | 4 | 3 |
+| 2026-11-06 | 43 | 18 | 3 | 3 | 4 | 3 |
 <!-- STATS:END -->
 
 ---
@@ -171,11 +171,11 @@ The data model is structured so those questions can be answered from the ledger 
 |------|-------|----------|--------|-------|---------|
 | BlueSkyXN/CPA-Core-LTS | 1.000 | 7 | report_only | 12 | 2026-11-11 |
 | kaitranntt/CLIProxyAPIPlus | 1.000 | 6 | report_only | 275 | 2026-12-04 |
-| router-for-me/CLIProxyAPI | 1.000 | 5 | report_only | 60071 | 2026-12-05 |
-| coddy-project/coddy-agent | 0.390 | 2 | report_only | 217 | 2026-12-03 |
-| zhu748/aistudio-api | 0.390 | 2 | report_only | 0 | 2026-11-12 |
-| Xustalis/OpenPanda | 0.390 | 2 | watch | 18 | 2026-11-26 |
+| coddy-project/coddy-agent | 0.390 | 2 | report_only | 220 | 2026-12-06 |
+| YOIMIYA66/relaypass | 0.390 | 2 | watch | 1 | 2026-12-02 |
 | xd88dx/afree-proxy | 0.390 | 2 | watch | 1 | 2026-11-28 |
+| VKirill/bb-plugin-antigravity-pool | 0.390 | 2 | watch | 0 | 2026-12-06 |
+| zhu748/aistudio-api | 0.390 | 2 | report_only | 0 | 2026-11-12 |
 | wj-sidiss/otopilot | 0.390 | 2 | watch | 265 | 2026-12-04 |
 <!-- REPO_STATS:END -->
 
