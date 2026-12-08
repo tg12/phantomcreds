@@ -130,6 +130,7 @@ The data model is structured so those questions can be answered from the ledger 
 <!-- STATS:START -->
 | Date | Scanned | Flagged | High Risk | Issue-Worthy | Report Only | New High Risk |
 |------|---------|---------|-----------|--------------|-------------|---------------|
+| 2026-12-08 | 38 | 5 | 0 | 1 | 1 | 0 |
 | 2026-12-07 | 38 | 7 | 2 | 3 | 3 | 0 |
 | 2026-12-06 | 29 | 8 | 2 | 2 | 4 | 0 |
 | 2026-12-05 | 33 | 8 | 3 | 3 | 5 | 0 |
@@ -158,8 +159,7 @@ The data model is structured so those questions can be answered from the ledger 
 | 2026-11-11 | 38 | 14 | 1 | 1 | 2 | 0 |
 | 2026-11-10 | 37 | 17 | 1 | 1 | 2 | 0 |
 | 2026-11-09 | 31 | 10 | 1 | 1 | 3 | 0 |
-| 2026-11-08 | 33 | 12 | 2 | 2 | 2 | 0 |
-| 2026-11-07 | 42 | 16 | 2 | 2 | 2 | 2 |
+| 2026-11-08 | 33 | 12 | 2 | 2 | 2 | 2 |
 <!-- STATS:END -->
 
 ---
@@ -169,13 +169,11 @@ The data model is structured so those questions can be answered from the ledger 
 <!-- REPO_STATS:START -->
 | Repo | Score | Findings | Action | Stars | Updated |
 |------|-------|----------|--------|-------|---------|
-| BlueSkyXN/CPA-Core-LTS | 1.000 | 7 | report_only | 12 | 2026-11-11 |
-| kaitranntt/CLIProxyAPIPlus | 1.000 | 6 | report_only | 275 | 2026-12-04 |
 | w0h1v/nixcavate | 0.560 | 2 | file_issue | 1 | 2026-11-12 |
 | coddy-project/coddy-agent | 0.390 | 2 | report_only | 222 | 2026-12-07 |
 | xd88dx/afree-proxy | 0.390 | 2 | watch | 1 | 2026-11-28 |
-| YOIMIYA66/relaypass | 0.390 | 2 | watch | 1 | 2026-12-02 |
 | wj-sidiss/otopilot | 0.390 | 2 | watch | 266 | 2026-12-07 |
+| wannanbigpig/codex-accounts-manager | 0.390 | 2 | watch | 146 | 2026-12-08 |
 <!-- REPO_STATS:END -->
 
 ---
