@@ -130,6 +130,7 @@ The data model is structured so those questions can be answered from the ledger 
 <!-- STATS:START -->
 | Date | Scanned | Flagged | High Risk | Issue-Worthy | Report Only | New High Risk |
 |------|---------|---------|-----------|--------------|-------------|---------------|
+| 2026-12-09 | 35 | 6 | 0 | 1 | 1 | 0 |
 | 2026-12-08 | 38 | 5 | 0 | 1 | 1 | 0 |
 | 2026-12-07 | 38 | 7 | 2 | 3 | 3 | 0 |
 | 2026-12-06 | 29 | 8 | 2 | 2 | 4 | 0 |
@@ -142,7 +143,7 @@ The data model is structured so those questions can be answered from the ledger 
 | 2026-11-28 | 36 | 11 | 2 | 2 | 4 | 0 |
 | 2026-11-27 | 42 | 12 | 3 | 3 | 5 | 0 |
 | 2026-11-26 | 41 | 13 | 3 | 3 | 4 | 0 |
-| 2026-11-25 | 40 | 13 | 3 | 3 | 4 | 0 |
+| 2026-11-25 | 40 | 13 | 3 | 3 | 4 | 1 |
 | 2026-11-24 | 32 | 8 | 2 | 2 | 3 | 0 |
 | 2026-11-23 | 32 | 12 | 2 | 3 | 3 | 0 |
 | 2026-11-22 | 34 | 13 | 2 | 3 | 3 | 0 |
@@ -158,8 +159,7 @@ The data model is structured so those questions can be answered from the ledger 
 | 2026-11-12 | 38 | 15 | 1 | 1 | 2 | 0 |
 | 2026-11-11 | 38 | 14 | 1 | 1 | 2 | 0 |
 | 2026-11-10 | 37 | 17 | 1 | 1 | 2 | 0 |
-| 2026-11-09 | 31 | 10 | 1 | 1 | 3 | 0 |
-| 2026-11-08 | 33 | 12 | 2 | 2 | 2 | 2 |
+| 2026-11-09 | 31 | 10 | 1 | 1 | 3 | 1 |
 <!-- STATS:END -->
 
 ---
@@ -171,6 +171,7 @@ The data model is structured so those questions can be answered from the ledger 
 |------|-------|----------|--------|-------|---------|
 | w0h1v/nixcavate | 0.560 | 2 | file_issue | 1 | 2026-11-12 |
 | coddy-project/coddy-agent | 0.390 | 2 | report_only | 222 | 2026-12-07 |
+| vitorfratucci/workstation | 0.390 | 2 | watch | 0 | 2026-12-09 |
 | xd88dx/afree-proxy | 0.390 | 2 | watch | 1 | 2026-11-28 |
 | wj-sidiss/otopilot | 0.390 | 2 | watch | 266 | 2026-12-07 |
 | wannanbigpig/codex-accounts-manager | 0.390 | 2 | watch | 146 | 2026-12-08 |
