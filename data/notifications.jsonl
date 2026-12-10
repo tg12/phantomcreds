@@ -92,3 +92,4 @@
 {"repo_full_name": "w0h1v/nixcavate", "event": "skipped_closed", "issue_number": 1, "title": "[phantomcreds] Exposed secrets detected in this repository", "scan_date": "2026-12-07", "recorded_at": "2026-12-07T20:41:17.371621+00:00"}
 {"repo_full_name": "w0h1v/nixcavate", "event": "skipped_closed", "issue_number": 1, "title": "[phantomcreds] Exposed secrets detected in this repository", "scan_date": "2026-12-08", "recorded_at": "2026-12-08T19:28:43.145564+00:00"}
 {"repo_full_name": "w0h1v/nixcavate", "event": "skipped_closed", "issue_number": 1, "title": "[phantomcreds] Exposed secrets detected in this repository", "scan_date": "2026-12-09", "recorded_at": "2026-12-09T22:15:52.260667+00:00"}
+{"repo_full_name": "w0h1v/nixcavate", "event": "skipped_closed", "issue_number": 1, "title": "[phantomcreds] Exposed secrets detected in this repository", "scan_date": "2026-12-10", "recorded_at": "2026-12-10T23:54:50.235491+00:00"}
