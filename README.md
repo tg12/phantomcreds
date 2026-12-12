@@ -130,6 +130,7 @@ The data model is structured so those questions can be answered from the ledger 
 <!-- STATS:START -->
 | Date | Scanned | Flagged | High Risk | Issue-Worthy | Report Only | New High Risk |
 |------|---------|---------|-----------|--------------|-------------|---------------|
+| 2026-12-12 | 29 | 3 | 1 | 1 | 2 | 0 |
 | 2026-12-10 | 35 | 8 | 1 | 2 | 2 | 0 |
 | 2026-12-09 | 35 | 6 | 0 | 1 | 1 | 0 |
 | 2026-12-08 | 38 | 5 | 0 | 1 | 1 | 0 |
@@ -158,8 +159,7 @@ The data model is structured so those questions can be answered from the ledger 
 | 2026-11-14 | 33 | 8 | 1 | 2 | 2 | 0 |
 | 2026-11-13 | 34 | 8 | 1 | 2 | 2 | 0 |
 | 2026-11-12 | 38 | 15 | 1 | 1 | 2 | 0 |
-| 2026-11-11 | 38 | 14 | 1 | 1 | 2 | 0 |
-| 2026-11-10 | 37 | 17 | 1 | 1 | 2 | 1 |
+| 2026-11-11 | 38 | 14 | 1 | 1 | 2 | 1 |
 <!-- STATS:END -->
 
 ---
@@ -169,14 +169,9 @@ The data model is structured so those questions can be answered from the ledger 
 <!-- REPO_STATS:START -->
 | Repo | Score | Findings | Action | Stars | Updated |
 |------|-------|----------|--------|-------|---------|
-| router-for-me/CLIProxyAPI | 1.000 | 5 | report_only | 60433 | 2026-12-10 |
-| w0h1v/nixcavate | 0.560 | 2 | file_issue | 1 | 2026-11-12 |
-| coddy-project/coddy-agent | 0.390 | 2 | report_only | 222 | 2026-12-10 |
-| mixpeek/amux | 0.390 | 2 | watch | 588 | 2026-12-10 |
+| kaitranntt/CLIProxyAPIPlus | 1.000 | 6 | report_only | 276 | 2026-12-09 |
+| coddy-project/coddy-agent | 0.390 | 2 | report_only | 223 | 2026-12-11 |
 | xd88dx/afree-proxy | 0.390 | 2 | watch | 1 | 2026-11-28 |
-| yusongcao2004/codex-claude-relay | 0.390 | 2 | watch | 0 | 2026-12-10 |
-| wj-sidiss/otopilot | 0.390 | 2 | watch | 266 | 2026-12-07 |
-| wannanbigpig/codex-accounts-manager | 0.390 | 2 | watch | 147 | 2026-12-10 |
 <!-- REPO_STATS:END -->
 
 ---
