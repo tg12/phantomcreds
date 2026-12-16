@@ -130,7 +130,7 @@ The data model is structured so those questions can be answered from the ledger 
 <!-- STATS:START -->
 | Date | Scanned | Flagged | High Risk | Issue-Worthy | Report Only | New High Risk |
 |------|---------|---------|-----------|--------------|-------------|---------------|
-| 2026-12-16 | 37 | 9 | 2 | 2 | 2 | 0 |
+| 2026-12-16 | 45 | 13 | 2 | 2 | 4 | 0 |
 | 2026-12-15 | 36 | 9 | 2 | 2 | 3 | 0 |
 | 2026-12-13 | 31 | 6 | 1 | 1 | 2 | 0 |
 | 2026-12-12 | 37 | 6 | 1 | 1 | 3 | 0 |
@@ -178,6 +178,10 @@ The data model is structured so those questions can be answered from the ledger 
 | xinming-chenniang/dsh-session-slice | 0.390 | 2 | watch | 0 | 2026-11-29 |
 | VigilOSS/Vigil | 0.390 | 2 | watch | 35 | 2026-11-25 |
 | wannanbigpig/codex-accounts-manager | 0.390 | 2 | watch | 147 | 2026-12-10 |
+| WorldOfPets/freeProxyOpenAiCompatibility | 0.390 | 2 | watch | 25 | 2026-12-16 |
+| ZenRows/cli | 0.390 | 2 | report_only | 19 | 2026-12-02 |
+| WarAdmiral95/aws-topology | 0.390 | 2 | watch | 0 | 2026-12-16 |
+| zzunkie/yardlet | 0.390 | 2 | report_only | 50 | 2026-12-12 |
 <!-- REPO_STATS:END -->
 
 ---
