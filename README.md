@@ -130,6 +130,7 @@ The data model is structured so those questions can be answered from the ledger 
 <!-- STATS:START -->
 | Date | Scanned | Flagged | High Risk | Issue-Worthy | Report Only | New High Risk |
 |------|---------|---------|-----------|--------------|-------------|---------------|
+| 2026-12-19 | 30 | 7 | 1 | 1 | 3 | 0 |
 | 2026-12-18 | 34 | 12 | 2 | 2 | 3 | 0 |
 | 2026-12-17 | 37 | 12 | 2 | 2 | 4 | 0 |
 | 2026-12-16 | 45 | 13 | 2 | 2 | 4 | 0 |
@@ -158,8 +159,7 @@ The data model is structured so those questions can be answered from the ledger 
 | 2026-11-20 | 37 | 14 | 2 | 2 | 2 | 0 |
 | 2026-11-19 | 40 | 12 | 2 | 2 | 2 | 1 |
 | 2026-11-18 | 35 | 7 | 1 | 1 | 3 | 0 |
-| 2026-11-17 | 35 | 8 | 2 | 2 | 3 | 0 |
-| 2026-11-16 | 41 | 13 | 2 | 2 | 5 | 2 |
+| 2026-11-17 | 35 | 8 | 2 | 2 | 3 | 2 |
 <!-- STATS:END -->
 
 ---
@@ -170,17 +170,12 @@ The data model is structured so those questions can be answered from the ledger 
 | Repo | Score | Findings | Action | Stars | Updated |
 |------|-------|----------|--------|-------|---------|
 | BlueSkyXN/CPA-Core-LTS | 1.000 | 7 | report_only | 12 | 2026-11-11 |
-| traylinx/switchAILocal | 0.950 | 4 | file_issue | 4 | 2026-11-28 |
-| coddy-project/coddy-agent | 0.390 | 2 | report_only | 226 | 2026-12-17 |
-| zthreefires/relaybot | 0.390 | 2 | watch | 2 | 2026-12-15 |
-| YaooGo/NotchRelay | 0.390 | 2 | watch | 0 | 2026-12-18 |
-| loganpendragonmultiverse/browser-session-export-privacy-scrubber | 0.390 | 2 | watch | 0 | 2026-10-19 |
+| max-ramas/rms-mail-public | 0.390 | 2 | watch | 25 | 2026-11-26 |
+| coddy-project/coddy-agent | 0.390 | 2 | report_only | 227 | 2026-12-19 |
 | mixpeek/amux | 0.390 | 2 | watch | 596 | 2026-12-18 |
-| wangzw/peers | 0.390 | 2 | watch | 1 | 2026-12-18 |
 | warmdev17/modex | 0.390 | 2 | watch | 1 | 2026-12-13 |
 | xd88dx/afree-proxy | 0.390 | 2 | watch | 1 | 2026-11-28 |
 | zirk-a/LegacyRelay | 0.390 | 2 | report_only | 1 | 2026-12-17 |
-| VigilOSS/Vigil | 0.390 | 2 | watch | 35 | 2026-11-25 |
 <!-- REPO_STATS:END -->
 
 ---
