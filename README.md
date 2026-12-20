@@ -130,6 +130,7 @@ The data model is structured so those questions can be answered from the ledger 
 <!-- STATS:START -->
 | Date | Scanned | Flagged | High Risk | Issue-Worthy | Report Only | New High Risk |
 |------|---------|---------|-----------|--------------|-------------|---------------|
+| 2026-12-20 | 29 | 8 | 2 | 2 | 4 | 0 |
 | 2026-12-19 | 30 | 7 | 1 | 1 | 3 | 0 |
 | 2026-12-18 | 34 | 12 | 2 | 2 | 3 | 0 |
 | 2026-12-17 | 37 | 12 | 2 | 2 | 4 | 0 |
@@ -154,12 +155,11 @@ The data model is structured so those questions can be answered from the ledger 
 | 2026-11-25 | 40 | 13 | 3 | 3 | 4 | 1 |
 | 2026-11-24 | 32 | 8 | 2 | 2 | 3 | 0 |
 | 2026-11-23 | 32 | 12 | 2 | 3 | 3 | 0 |
-| 2026-11-22 | 34 | 13 | 2 | 3 | 3 | 0 |
+| 2026-11-22 | 34 | 13 | 2 | 3 | 3 | 1 |
 | 2026-11-21 | 38 | 14 | 2 | 3 | 2 | 0 |
 | 2026-11-20 | 37 | 14 | 2 | 2 | 2 | 0 |
 | 2026-11-19 | 40 | 12 | 2 | 2 | 2 | 1 |
-| 2026-11-18 | 35 | 7 | 1 | 1 | 3 | 0 |
-| 2026-11-17 | 35 | 8 | 2 | 2 | 3 | 2 |
+| 2026-11-18 | 35 | 7 | 1 | 1 | 3 | 1 |
 <!-- STATS:END -->
 
 ---
@@ -170,12 +170,13 @@ The data model is structured so those questions can be answered from the ledger 
 | Repo | Score | Findings | Action | Stars | Updated |
 |------|-------|----------|--------|-------|---------|
 | BlueSkyXN/CPA-Core-LTS | 1.000 | 7 | report_only | 12 | 2026-11-11 |
+| kaitranntt/CLIProxyAPIPlus | 1.000 | 6 | report_only | 276 | 2026-12-09 |
 | max-ramas/rms-mail-public | 0.390 | 2 | watch | 25 | 2026-11-26 |
 | coddy-project/coddy-agent | 0.390 | 2 | report_only | 227 | 2026-12-19 |
-| mixpeek/amux | 0.390 | 2 | watch | 596 | 2026-12-18 |
-| warmdev17/modex | 0.390 | 2 | watch | 1 | 2026-12-13 |
 | xd88dx/afree-proxy | 0.390 | 2 | watch | 1 | 2026-11-28 |
-| zirk-a/LegacyRelay | 0.390 | 2 | report_only | 1 | 2026-12-17 |
+| mixpeek/amux | 0.390 | 2 | watch | 596 | 2026-12-18 |
+| YaooGo/NotchRelay | 0.390 | 2 | watch | 1 | 2026-12-19 |
+| wangbingnan136/agy-max | 0.390 | 2 | report_only | 257 | 2026-12-19 |
 <!-- REPO_STATS:END -->
 
 ---
