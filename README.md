@@ -130,6 +130,7 @@ The data model is structured so those questions can be answered from the ledger 
 <!-- STATS:START -->
 | Date | Scanned | Flagged | High Risk | Issue-Worthy | Report Only | New High Risk |
 |------|---------|---------|-----------|--------------|-------------|---------------|
+| 2026-12-24 | 37 | 9 | 2 | 2 | 5 | 0 |
 | 2026-12-23 | 38 | 8 | 2 | 2 | 3 | 0 |
 | 2026-12-22 | 35 | 12 | 3 | 3 | 5 | 1 |
 | 2026-12-21 | 35 | 11 | 2 | 2 | 4 | 0 |
@@ -157,9 +158,8 @@ The data model is structured so those questions can be answered from the ledger 
 | 2026-11-26 | 41 | 13 | 3 | 3 | 4 | 0 |
 | 2026-11-25 | 40 | 13 | 3 | 3 | 4 | 1 |
 | 2026-11-24 | 32 | 8 | 2 | 2 | 3 | 0 |
-| 2026-11-23 | 32 | 12 | 2 | 3 | 3 | 0 |
-| 2026-11-22 | 34 | 13 | 2 | 3 | 3 | 1 |
-| 2026-11-21 | 38 | 14 | 2 | 3 | 2 | 2 |
+| 2026-11-23 | 32 | 12 | 2 | 3 | 3 | 1 |
+| 2026-11-22 | 34 | 13 | 2 | 3 | 3 | 2 |
 <!-- STATS:END -->
 
 ---
@@ -170,13 +170,14 @@ The data model is structured so those questions can be answered from the ledger 
 | Repo | Score | Findings | Action | Stars | Updated |
 |------|-------|----------|--------|-------|---------|
 | BlueSkyXN/CPA-Core-LTS | 1.000 | 7 | report_only | 12 | 2026-11-11 |
-| kaitranntt/CLIProxyAPIPlus | 1.000 | 6 | report_only | 276 | 2026-12-09 |
+| kaitranntt/CLIProxyAPIPlus | 1.000 | 6 | report_only | 277 | 2026-12-24 |
 | hongkongkiwi-ai-lab/cookie-bridge | 0.390 | 2 | watch | 1 | 2026-12-22 |
-| coddy-project/coddy-agent | 0.390 | 2 | report_only | 228 | 2026-12-23 |
-| warmdev17/modex | 0.390 | 2 | watch | 1 | 2026-12-20 |
+| coddy-project/coddy-agent | 0.390 | 2 | report_only | 229 | 2026-12-24 |
+| mixpeek/amux | 0.390 | 2 | watch | 598 | 2026-12-24 |
+| VigilOSS/Vigil | 0.390 | 2 | watch | 35 | 2026-11-25 |
+| znnz-api/Little-Mungbean | 0.390 | 2 | report_only | 13 | 2026-12-24 |
 | xd88dx/afree-proxy | 0.390 | 2 | watch | 1 | 2026-11-28 |
-| xurygoat/Relay | 0.390 | 2 | watch | 0 | 2026-12-23 |
-| wannanbigpig/codex-accounts-manager | 0.390 | 2 | watch | 148 | 2026-12-19 |
+| zzunkie/yardlet | 0.390 | 2 | report_only | 53 | 2026-12-22 |
 <!-- REPO_STATS:END -->
 
 ---
