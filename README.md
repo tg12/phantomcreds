@@ -130,6 +130,7 @@ The data model is structured so those questions can be answered from the ledger 
 <!-- STATS:START -->
 | Date | Scanned | Flagged | High Risk | Issue-Worthy | Report Only | New High Risk |
 |------|---------|---------|-----------|--------------|-------------|---------------|
+| 2026-12-27 | 33 | 9 | 1 | 1 | 1 | 0 |
 | 2026-12-26 | 34 | 9 | 1 | 1 | 2 | 0 |
 | 2026-12-25 | 37 | 7 | 2 | 2 | 3 | 0 |
 | 2026-12-24 | 37 | 9 | 2 | 2 | 5 | 0 |
@@ -158,8 +159,7 @@ The data model is structured so those questions can be answered from the ledger 
 | 2026-11-28 | 36 | 11 | 2 | 2 | 4 | 0 |
 | 2026-11-27 | 42 | 12 | 3 | 3 | 5 | 1 |
 | 2026-11-26 | 41 | 13 | 3 | 3 | 4 | 0 |
-| 2026-11-25 | 40 | 13 | 3 | 3 | 4 | 1 |
-| 2026-11-24 | 32 | 8 | 2 | 2 | 3 | 2 |
+| 2026-11-25 | 40 | 13 | 3 | 3 | 4 | 3 |
 <!-- STATS:END -->
 
 ---
@@ -170,14 +170,14 @@ The data model is structured so those questions can be answered from the ledger 
 | Repo | Score | Findings | Action | Stars | Updated |
 |------|-------|----------|--------|-------|---------|
 | BlueSkyXN/CPA-Core-LTS | 1.000 | 7 | report_only | 12 | 2026-11-11 |
-| coddy-project/coddy-agent | 0.390 | 2 | report_only | 230 | 2026-12-25 |
-| mixpeek/amux | 0.390 | 2 | watch | 600 | 2026-12-25 |
-| XDOTDEX/dex-browser | 0.390 | 2 | watch | 1 | 2026-12-17 |
-| Xustalis/OpenPanda | 0.390 | 2 | watch | 19 | 2026-12-09 |
+| mixpeek/amux | 0.390 | 2 | watch | 602 | 2026-12-27 |
+| warmdev17/modex | 0.390 | 2 | watch | 1 | 2026-12-20 |
+| xAaronEXE/AgentRelay | 0.390 | 2 | watch | 1 | 2026-12-26 |
 | xd88dx/afree-proxy | 0.390 | 2 | watch | 1 | 2026-11-28 |
+| VMatee/ai-cli-pool | 0.390 | 2 | watch | 0 | 2026-12-26 |
+| xinming-chenniang/dsh-session-slice | 0.390 | 2 | watch | 0 | 2026-12-25 |
 | witqq/agent-session-exporter | 0.390 | 2 | watch | 0 | 2026-09-06 |
-| XDTrees/dsh-xdpool | 0.390 | 2 | watch | 782 | 2026-12-26 |
-| VigilOSS/Vigil | 0.390 | 2 | watch | 35 | 2026-11-25 |
+| VigilOSS/Vigil | 0.390 | 2 | watch | 36 | 2026-12-26 |
 <!-- REPO_STATS:END -->
 
 ---
