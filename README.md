@@ -130,6 +130,7 @@ The data model is structured so those questions can be answered from the ledger 
 <!-- STATS:START -->
 | Date | Scanned | Flagged | High Risk | Issue-Worthy | Report Only | New High Risk |
 |------|---------|---------|-----------|--------------|-------------|---------------|
+| 2026-12-28 | 32 | 12 | 2 | 2 | 4 | 0 |
 | 2026-12-27 | 33 | 9 | 1 | 1 | 1 | 0 |
 | 2026-12-26 | 34 | 9 | 1 | 1 | 2 | 0 |
 | 2026-12-25 | 37 | 7 | 2 | 2 | 3 | 0 |
@@ -158,8 +159,7 @@ The data model is structured so those questions can be answered from the ledger 
 | 2026-11-29 | 27 | 8 | 2 | 2 | 4 | 0 |
 | 2026-11-28 | 36 | 11 | 2 | 2 | 4 | 0 |
 | 2026-11-27 | 42 | 12 | 3 | 3 | 5 | 1 |
-| 2026-11-26 | 41 | 13 | 3 | 3 | 4 | 0 |
-| 2026-11-25 | 40 | 13 | 3 | 3 | 4 | 3 |
+| 2026-11-26 | 41 | 13 | 3 | 3 | 4 | 3 |
 <!-- STATS:END -->
 
 ---
@@ -170,13 +170,16 @@ The data model is structured so those questions can be answered from the ledger 
 | Repo | Score | Findings | Action | Stars | Updated |
 |------|-------|----------|--------|-------|---------|
 | BlueSkyXN/CPA-Core-LTS | 1.000 | 7 | report_only | 12 | 2026-11-11 |
-| mixpeek/amux | 0.390 | 2 | watch | 602 | 2026-12-27 |
+| router-for-me/CLIProxyAPI | 1.000 | 5 | report_only | 61438 | 2026-12-28 |
+| mixpeek/amux | 0.390 | 2 | watch | 603 | 2026-12-28 |
+| wcqqq1214/astrbot_plugin_openai_oauth | 0.390 | 2 | report_only | 4 | 2026-11-11 |
 | warmdev17/modex | 0.390 | 2 | watch | 1 | 2026-12-20 |
-| xAaronEXE/AgentRelay | 0.390 | 2 | watch | 1 | 2026-12-26 |
 | xd88dx/afree-proxy | 0.390 | 2 | watch | 1 | 2026-11-28 |
-| VMatee/ai-cli-pool | 0.390 | 2 | watch | 0 | 2026-12-26 |
+| yuuki/ssh_session_exporter | 0.390 | 2 | watch | 0 | 2026-11-11 |
 | xinming-chenniang/dsh-session-slice | 0.390 | 2 | watch | 0 | 2026-12-25 |
 | witqq/agent-session-exporter | 0.390 | 2 | watch | 0 | 2026-09-06 |
+| zzunkie/yardlet | 0.390 | 2 | report_only | 55 | 2026-12-28 |
+| wannanbigpig/codex-accounts-manager | 0.390 | 2 | watch | 148 | 2026-12-19 |
 | VigilOSS/Vigil | 0.390 | 2 | watch | 36 | 2026-12-26 |
 <!-- REPO_STATS:END -->
 
