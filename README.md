@@ -130,6 +130,7 @@ The data model is structured so those questions can be answered from the ledger 
 <!-- STATS:START -->
 | Date | Scanned | Flagged | High Risk | Issue-Worthy | Report Only | New High Risk |
 |------|---------|---------|-----------|--------------|-------------|---------------|
+| 2026-12-30 | 42 | 10 | 2 | 2 | 2 | 0 |
 | 2026-12-29 | 39 | 11 | 2 | 2 | 2 | 0 |
 | 2026-12-28 | 32 | 12 | 2 | 2 | 4 | 0 |
 | 2026-12-27 | 33 | 9 | 1 | 1 | 1 | 0 |
@@ -154,12 +155,11 @@ The data model is structured so those questions can be answered from the ledger 
 | 2026-12-06 | 29 | 8 | 2 | 2 | 4 | 0 |
 | 2026-12-05 | 33 | 8 | 3 | 3 | 5 | 0 |
 | 2026-12-04 | 41 | 8 | 3 | 3 | 6 | 0 |
-| 2026-12-03 | 41 | 9 | 3 | 3 | 6 | 0 |
+| 2026-12-03 | 41 | 9 | 3 | 3 | 6 | 1 |
 | 2026-12-02 | 43 | 8 | 2 | 3 | 4 | 0 |
 | 2026-11-30 | 40 | 7 | 1 | 2 | 3 | 0 |
 | 2026-11-29 | 27 | 8 | 2 | 2 | 4 | 0 |
-| 2026-11-28 | 36 | 11 | 2 | 2 | 4 | 0 |
-| 2026-11-27 | 42 | 12 | 3 | 3 | 5 | 3 |
+| 2026-11-28 | 36 | 11 | 2 | 2 | 4 | 2 |
 <!-- STATS:END -->
 
 ---
@@ -170,14 +170,13 @@ The data model is structured so those questions can be answered from the ledger 
 | Repo | Score | Findings | Action | Stars | Updated |
 |------|-------|----------|--------|-------|---------|
 | BlueSkyXN/CPA-Core-LTS | 1.000 | 7 | report_only | 12 | 2026-11-11 |
-| router-for-me/CLIProxyAPI | 1.000 | 5 | report_only | 61484 | 2026-12-29 |
-| mixpeek/amux | 0.390 | 2 | watch | 603 | 2026-12-28 |
-| Xustalis/OpenPanda | 0.390 | 2 | watch | 20 | 2026-12-29 |
+| router-for-me/CLIProxyAPI | 1.000 | 5 | report_only | 61536 | 2026-12-30 |
+| max-ramas/rms-mail-public | 0.390 | 2 | watch | 25 | 2026-11-26 |
+| yogeshmlv/agency-mail-automation | 0.390 | 2 | watch | 0 | 2026-12-30 |
+| zhoushoujianwork/offload | 0.390 | 2 | watch | 2 | 2026-12-11 |
 | xd88dx/afree-proxy | 0.390 | 2 | watch | 1 | 2026-11-28 |
-| YSGN1/RelayMemory | 0.390 | 2 | watch | 0 | 2026-12-29 |
 | yuuki/ssh_session_exporter | 0.390 | 2 | watch | 0 | 2026-11-11 |
-| xinming-chenniang/dsh-session-slice | 0.390 | 2 | watch | 0 | 2026-12-25 |
-| WGooold/Orbis | 0.390 | 2 | watch | 69 | 2026-12-28 |
+| WGooold/Orbis | 0.390 | 2 | watch | 70 | 2026-12-30 |
 | wannanbigpig/codex-accounts-manager | 0.390 | 2 | watch | 148 | 2026-12-19 |
 | VigilOSS/Vigil | 0.390 | 2 | watch | 36 | 2026-12-26 |
 <!-- REPO_STATS:END -->
