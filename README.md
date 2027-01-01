@@ -130,6 +130,7 @@ The data model is structured so those questions can be answered from the ledger 
 <!-- STATS:START -->
 | Date | Scanned | Flagged | High Risk | Issue-Worthy | Report Only | New High Risk |
 |------|---------|---------|-----------|--------------|-------------|---------------|
+| 2027-01-01 | 38 | 8 | 1 | 1 | 2 | 1 |
 | 2026-12-31 | 40 | 10 | 2 | 2 | 3 | 0 |
 | 2026-12-30 | 42 | 10 | 2 | 2 | 2 | 0 |
 | 2026-12-29 | 39 | 11 | 2 | 2 | 2 | 0 |
@@ -157,9 +158,8 @@ The data model is structured so those questions can be answered from the ledger 
 | 2026-12-05 | 33 | 8 | 3 | 3 | 5 | 0 |
 | 2026-12-04 | 41 | 8 | 3 | 3 | 6 | 0 |
 | 2026-12-03 | 41 | 9 | 3 | 3 | 6 | 1 |
-| 2026-12-02 | 43 | 8 | 2 | 3 | 4 | 0 |
-| 2026-11-30 | 40 | 7 | 1 | 2 | 3 | 0 |
-| 2026-11-29 | 27 | 8 | 2 | 2 | 4 | 2 |
+| 2026-12-02 | 43 | 8 | 2 | 3 | 4 | 1 |
+| 2026-11-30 | 40 | 7 | 1 | 2 | 3 | 1 |
 <!-- STATS:END -->
 
 ---
@@ -169,16 +169,14 @@ The data model is structured so those questions can be answered from the ledger 
 <!-- REPO_STATS:START -->
 | Repo | Score | Findings | Action | Stars | Updated |
 |------|-------|----------|--------|-------|---------|
-| BlueSkyXN/CPA-Core-LTS | 1.000 | 7 | report_only | 12 | 2026-11-11 |
-| router-for-me/CLIProxyAPI | 1.000 | 5 | report_only | 61576 | 2026-12-31 |
+| rune-gh/t3code-proxy | 1.000 | 4 | file_issue | 7 | 2026-12-31 |
 | max-ramas/rms-mail-public | 0.390 | 2 | watch | 25 | 2026-11-26 |
 | yogeshmlv/agency-mail-automation | 0.390 | 2 | watch | 1 | 2026-12-30 |
-| viral-vision-media/cyberdeck | 0.390 | 2 | watch | 0 | 2026-12-31 |
+| lsyes/workbuddy-proxy | 0.390 | 2 | watch | 0 | 2027-01-01 |
+| xshanev/Shanev-Space | 0.390 | 2 | watch | 2 | 2027-01-01 |
 | xd88dx/afree-proxy | 0.390 | 2 | watch | 1 | 2026-11-28 |
 | zirk-a/LegacyRelay | 0.390 | 2 | report_only | 1 | 2026-12-17 |
-| washedtl/browser-mcp-relay | 0.390 | 2 | watch | 0 | 2026-12-31 |
-| xiedou9/dsh-loomy-connect | 0.390 | 2 | watch | 0 | 2026-12-29 |
-| xiaobaiaddoil/AgentBox | 0.390 | 2 | watch | 0 | 2026-12-24 |
+| znnz-api/Little-Mungbean | 0.390 | 2 | report_only | 28 | 2027-01-01 |
 <!-- REPO_STATS:END -->
 
 ---
