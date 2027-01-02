@@ -130,6 +130,7 @@ The data model is structured so those questions can be answered from the ledger 
 <!-- STATS:START -->
 | Date | Scanned | Flagged | High Risk | Issue-Worthy | Report Only | New High Risk |
 |------|---------|---------|-----------|--------------|-------------|---------------|
+| 2027-01-02 | 31 | 7 | 1 | 1 | 1 | 0 |
 | 2027-01-01 | 38 | 8 | 1 | 1 | 2 | 1 |
 | 2026-12-31 | 40 | 10 | 2 | 2 | 3 | 0 |
 | 2026-12-30 | 42 | 10 | 2 | 2 | 2 | 0 |
@@ -158,8 +159,7 @@ The data model is structured so those questions can be answered from the ledger 
 | 2026-12-05 | 33 | 8 | 3 | 3 | 5 | 0 |
 | 2026-12-04 | 41 | 8 | 3 | 3 | 6 | 0 |
 | 2026-12-03 | 41 | 9 | 3 | 3 | 6 | 1 |
-| 2026-12-02 | 43 | 8 | 2 | 3 | 4 | 1 |
-| 2026-11-30 | 40 | 7 | 1 | 2 | 3 | 1 |
+| 2026-12-02 | 43 | 8 | 2 | 3 | 4 | 2 |
 <!-- STATS:END -->
 
 ---
@@ -169,14 +169,13 @@ The data model is structured so those questions can be answered from the ledger 
 <!-- REPO_STATS:START -->
 | Repo | Score | Findings | Action | Stars | Updated |
 |------|-------|----------|--------|-------|---------|
-| rune-gh/t3code-proxy | 1.000 | 4 | file_issue | 7 | 2026-12-31 |
+| rune-gh/t3code-proxy | 1.000 | 4 | file_issue | 8 | 2027-01-01 |
 | max-ramas/rms-mail-public | 0.390 | 2 | watch | 25 | 2026-11-26 |
 | yogeshmlv/agency-mail-automation | 0.390 | 2 | watch | 1 | 2026-12-30 |
-| lsyes/workbuddy-proxy | 0.390 | 2 | watch | 0 | 2027-01-01 |
-| xshanev/Shanev-Space | 0.390 | 2 | watch | 2 | 2027-01-01 |
+| vivek-gelp/crossdrive | 0.390 | 2 | watch | 2 | 2026-11-14 |
 | xd88dx/afree-proxy | 0.390 | 2 | watch | 1 | 2026-11-28 |
 | zirk-a/LegacyRelay | 0.390 | 2 | report_only | 1 | 2026-12-17 |
-| znnz-api/Little-Mungbean | 0.390 | 2 | report_only | 28 | 2027-01-01 |
+| xinming-chenniang/dsh-session-slice | 0.390 | 2 | watch | 0 | 2026-12-25 |
 <!-- REPO_STATS:END -->
 
 ---
